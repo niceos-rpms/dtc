@@ -1,0 +1,133 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:dtc:dtc:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "bison",
+      "flex",
+      "gcc",
+      "make",
+      "python3-devel",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-setuptools_scm",
+      "python3-wheel",
+      "swig"
+    ],
+    "Requires": [
+      "libfdt = 1.7.2-1",
+      "libfdt-devel = 1.7.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/dtc@1.7.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d8054d3206b8246a145ff328340f7694fe6a669bf223103c217e87dd7ca34cb7",
+  "metadata_format": 2,
+  "package_dir": "dtc",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/dtc.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "dtc-1.7.2.tar.xz",
+        "gost12": "8dd1fd4c9a65314c697aa05b215a5a7f6fc452b88c4c4af02c1d70597a369c26",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "dtc-1.7.2.tar.xz",
+        "remote_url": "https://www.kernel.org/pub/software/utils/dtc/dtc-1.7.2.tar.xz",
+        "sha256": "92d8ca769805ae1f176204230438fe52808f4e1c7944053c9eec0e649b237539",
+        "size": 169668,
+        "token": "https://www.kernel.org/pub/software/utils/dtc/dtc-1.7.2.tar.xz",
+        "wanted": "dtc-1.7.2.tar.xz"
+      },
+      {
+        "dst_name": "0001-build-fix-Dtools-false-build.patch",
+        "gost12": "efc4b3f3948fa1746746bdaaa42f8b55acb998b0cd0dcb6024069d36727a4a7a",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "0001-build-fix-Dtools-false-build.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/dtc/raw/rawhide/f/0001-build-fix-Dtools-false-build.patch",
+        "sha256": "fba329e1515b3ce99ad6def42ba9b0d5112ae85988dc615ba46acc9e2ba34869",
+        "size": 859,
+        "token": "https://src.fedoraproject.org/rpms/dtc/raw/rawhide/f/0001-build-fix-Dtools-false-build.patch",
+        "wanted": "0001-build-fix-Dtools-false-build.patch"
+      },
+      {
+        "dst_name": "dtc-Fix-discarded-const-qualifiers.patch",
+        "gost12": "717a1e929ecb90d4ec27bfa8e561fef3f2c2bf26357c37312eecce94282bad33",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "dtc-Fix-discarded-const-qualifiers.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/dtc/raw/rawhide/f/dtc-Fix-discarded-const-qualifiers.patch",
+        "sha256": "56016b4ab0ef2b4f68ceea90c7f545792db508d4cbe8fee52d7960bade416a57",
+        "size": 2511,
+        "token": "https://src.fedoraproject.org/rpms/dtc/raw/rawhide/f/dtc-Fix-discarded-const-qualifiers.patch",
+        "wanted": "dtc-Fix-discarded-const-qualifiers.patch"
+      }
+    ],
+    "patches_total": 2,
+    "sources_total": 1,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.7.2-1",
+    "gost12": "037e8d25bb9b1722ada951ec94c3b8999d0776150de8ae8d026cd3c8f21030b8",
+    "license": "GPL-2.0-or-later AND (GPL-2.0-or-later OR BSD-2-Clause)",
+    "name_tag": "dtc",
+    "preprocessed_sha256": "e373cb55ce1f6ae2aec9b161c467ef07e32bd486e1f1d5e76c5ff9a6896f99af",
+    "release": "1",
+    "sha256": "4e848193afa23226454919c34890b073b83f3aa16f8483af745ea269f1c5a68c",
+    "summary": "Compiler and decompiler for working with Device Tree files",
+    "url": "https://devicetree.org/",
+    "version": "1.7.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "devicetree.org",
+      "src.fedoraproject.org",
+      "www.kernel.org"
+    ]
+  }
+}

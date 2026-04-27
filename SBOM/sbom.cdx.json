@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://devicetree.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND (GPL-2.0-or-later OR BSD-2-Clause)"
+          }
+        }
+      ],
+      "name": "dtc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "dtc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.7.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4e848193afa23226454919c34890b073b83f3aa16f8483af745ea269f1c5a68c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d8054d3206b8246a145ff328340f7694fe6a669bf223103c217e87dd7ca34cb7"
+        }
+      ],
+      "purl": "pkg:rpm/dtc@1.7.2-1",
+      "type": "library",
+      "version": "1.7.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "92d8ca769805ae1f176204230438fe52808f4e1c7944053c9eec0e649b237539"
+        }
+      ],
+      "name": "dtc-1.7.2.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.kernel.org/pub/software/utils/dtc/dtc-1.7.2.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dtc-1.7.2.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fba329e1515b3ce99ad6def42ba9b0d5112ae85988dc615ba46acc9e2ba34869"
+        }
+      ],
+      "name": "0001-build-fix-Dtools-false-build.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dtc/raw/rawhide/f/0001-build-fix-Dtools-false-build.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-build-fix-Dtools-false-build.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "56016b4ab0ef2b4f68ceea90c7f545792db508d4cbe8fee52d7960bade416a57"
+        }
+      ],
+      "name": "dtc-Fix-discarded-const-qualifiers.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/dtc/raw/rawhide/f/dtc-Fix-discarded-const-qualifiers.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dtc-Fix-discarded-const-qualifiers.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://devicetree.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND (GPL-2.0-or-later OR BSD-2-Clause)"
+          }
+        }
+      ],
+      "name": "dtc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "dtc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.7.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4e848193afa23226454919c34890b073b83f3aa16f8483af745ea269f1c5a68c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d8054d3206b8246a145ff328340f7694fe6a669bf223103c217e87dd7ca34cb7"
+        }
+      ],
+      "purl": "pkg:rpm/dtc@1.7.2-1",
+      "type": "library",
+      "version": "1.7.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
